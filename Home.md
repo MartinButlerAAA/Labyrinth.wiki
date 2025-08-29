@@ -18,3 +18,10 @@ Approach 1: Start with a solid array (as shown on the left), then cut corridors 
 
 ![Approach1](https://github.com/user-attachments/assets/e4a22d6d-b141-4598-95ff-a9dcaf27bd86)
 
+Approach 2: Start with an array filled with concentric squares of blocks to form walls and concentric corridors. Add one block to each concentric corridor and at least one gap to each concentric wall. This will always have a way through, but will mean each maze is similar. 
+
+![Approach2](https://github.com/user-attachments/assets/fb67e440-57b4-46da-9b16-9fbee79f38ab)
+
+Approach 3: Start with an empty array and start drawing a spiral wall of blocks from the middle, then periodically reverse the direction of the spiral. As the wall is a continuous wall, there will always be a way through the maze, but the maze will likely be more difficult to keep track of. 
+
+![Approach3](https://github.com/user-attachments/assets/e5057c12-5633-494f-8851-041e323a4c5c)
