@@ -25,3 +25,12 @@ Approach 2: Start with an array filled with concentric squares of blocks to form
 Approach 3: Start with an empty array and start drawing a spiral wall of blocks from the middle, then periodically reverse the direction of the spiral. As the wall is a continuous wall, there will always be a way through the maze, but the maze will likely be more difficult to keep track of. 
 
 ![Approach3](https://github.com/user-attachments/assets/e5057c12-5633-494f-8851-041e323a4c5c)
+
+The third approach has the drawback that there are long straight corridors. I also gave up on developing an algorithm, as it turned out to be far more difficult than I expected to persuade a computer to use the above approach.
+
+Approach 4: After purchasing the board game Labyrinth to play over Christmas, I realised this was the best way to generate mazes. The maze is created by connecting a lot of blocks with 2 or 3 exits (see below). I also considered adding a 4-way junction.
+
+![Approach4a](https://github.com/user-attachments/assets/1848dbf2-58ee-4b4a-997f-fcf8aef6753e)
+
+Using combinations of the above 3x3 blocks, a complete maze can be assembled. The more blocks used, the more complex the maze becomes, as shown below:
+
