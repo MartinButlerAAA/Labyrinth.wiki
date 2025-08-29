@@ -28,7 +28,7 @@ Approach 3: Start with an empty array and start drawing a spiral wall of blocks 
 
 The third approach has the drawback that there are long straight corridors. I also gave up on developing an algorithm, as it turned out to be far more difficult than I expected to persuade a computer to use the above approach.
 
-Approach 4: After purchasing the board game Labyrinth to play over Christmas, I realised this was the best way to generate mazes. The maze is created by connecting a lot of blocks with 2 or 3 exits (see below). I also considered adding a 4-way junction.
+Approach 4: After purchasing the board game [Labyrinth](https://www.ravensburger.co.uk/en-GB/products/games/family-games/labyrinth-26448) to play over Christmas, I realised this was the best way to generate mazes. The maze is created by connecting a lot of blocks with 2 or 3 exits (see below). I also considered adding a 4-way junction.
 
 ![Approach4a](https://github.com/user-attachments/assets/1848dbf2-58ee-4b4a-997f-fcf8aef6753e)
 
