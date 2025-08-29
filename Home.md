@@ -34,3 +34,38 @@ Approach 4: After purchasing the board game Labyrinth to play over Christmas, I 
 
 Using combinations of the above 3x3 blocks, a complete maze can be assembled. The more blocks used, the more complex the maze becomes, as shown below:
 
+![Approach4b](https://github.com/user-attachments/assets/f4f28a9a-b9ae-4bde-b21b-af11b78db97a)
+
+I realised that the approach could be simplified further if only the four 3-way junctions were used. This would give a maze with many side turnings.
+
+Most of the marks for the A-Level project would therefore be obtained by writing about the development of the maze generation algorithm, showing prototype code and describing the difficulties encountered. In fact, it is better to have some problems, as there are more marks for describing how these are overcome.
+
+## 3D Display
+
+To display in 3D needs an array for the view along a corridor to be extracted for the current position in the maze. The player will see a three-dimensional view of the maze from their current position looking along a corridor. 
+
+![Pic5](https://github.com/user-attachments/assets/f6afe219-aead-4c1f-b8e9-1b26adedda37)
+
+The display will show the view along the corridor for the current position. The below examples match the above array examples:
+The Corridor is rendered into 3D as follows:
+
+![Pic6](https://github.com/user-attachments/assets/d519e066-cf1c-4a4b-aac0-faad647975f4)
+
+The Blocked corridor example is rendered to 3D as follows:
+
+![Pic7](https://github.com/user-attachments/assets/3294fcaf-564f-477e-ba52-549e4fb4bd70)
+
+And a corridor with side passages is rendered as follows:
+
+![Pic8](https://github.com/user-attachments/assets/5699fd8f-230f-4a37-9236-b0686d8bc788)
+
+Rotation is shown by sliding the image onto the screen from the opposite side than the direction of turn. This is enough to give the impression of turning.
+
+The project report needs to describe the overall requirements for the project, how the project was developed and post development testing. All marks are allocated based on the contents of the project report.
+
+
+
+
+
+
+
