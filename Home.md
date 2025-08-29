@@ -4,25 +4,23 @@ The Labyrinth game has been developed as an example [OCR A-Level Computer Scienc
 
 My [Connect4]( https://github.com/MartinButlerAAA/Connect4) game is another example A-Level project, which includes an example project report. The project is worth 20% of the overall course mark; all project marks are awarded for the report. The examiner will not look at or run the software. However, it is recommended that the report includes a link to a YouTube Video software demonstration.
 
-The algorithms to create the maze for each level and move around the maze (in 2D) were developed as a Visual Studio console program. The C code was then ported to the Wii U, where graphics functions (mainly to draw lines and text) were re-used from Connect4.
+The project is only viable if the mazes are created by the software, rather than using fixed mazes developed by the author. I investigated different approaches to generate mazes.
 
-The project is only viable if the mazes are created by the software, rather than using fixed mazes developed by the author. I investigated different approaches to generate random mazes.
-
-Approach 1: Start with a solid array (as shown on the left), then cut corridors through this starting from one corner. Make sure each new corridor intersects at least one existing corridor. 
+Approach 1: Start with a solid array (as shown on the left), then cut random corridors through it. Make sure each new corridor intersects at least one existing corridor. 
 
 ![Approach1](https://github.com/user-attachments/assets/e4a22d6d-b141-4598-95ff-a9dcaf27bd86)
 
-Approach 2: Start with an array filled with concentric squares of blocks to form walls and concentric corridors. Add one block to each concentric corridor and at least one gap to each concentric wall. This will always have a way through, but will mean each maze is similar. 
+Approach 2: Start with an array filled with concentric squares to form walls and concentric corridors. Add one random block to each concentric corridor and at least one random gap to each concentric wall. This will always have a way through, but will mean each maze is similar. 
 
 ![Approach2](https://github.com/user-attachments/assets/fb67e440-57b4-46da-9b16-9fbee79f38ab)
 
-Approach 3: Start with an empty array and start drawing a spiral wall of blocks from the middle, then periodically reverse the direction of the spiral. As the wall is continuous, there will always be a way through the maze. 
+Approach 3: Start in the centre of an empty array, drawing a spiral wall of blocks from the middle, then periodically reverse the direction of the spiral. As the wall is continuous, there will always be a way through the maze. 
 
 ![Approach3](https://github.com/user-attachments/assets/e5057c12-5633-494f-8851-041e323a4c5c)
 
 The third approach has the drawback that there are long straight corridors with few turnings. I also gave up on developing an algorithm, as it turned out to be far more difficult than I expected to persuade a computer to use the above approach.
 
-Approach 4: After purchasing the board game [Labyrinth](https://www.ravensburger.co.uk/en-GB/products/games/family-games/labyrinth-26448), I realised this was the best way to generate mazes. The maze is created by connecting a lot of blocks with multiple exits (see below).
+Approach 4: After purchasing the board game [Labyrinth](https://www.ravensburger.co.uk/en-GB/products/games/family-games/labyrinth-26448), I realised this was the best way to generate mazes. The maze is built from blocks with multiple exits (see below).
 
 ![Approach4a](https://github.com/user-attachments/assets/1848dbf2-58ee-4b4a-997f-fcf8aef6753e)
 
@@ -54,6 +52,6 @@ And a corridor with side passages is rendered as follows:
 
 ![Pic8](https://github.com/user-attachments/assets/5699fd8f-230f-4a37-9236-b0686d8bc788)
 
-Rotation is shown by sliding the image onto the screen from the opposite side than the direction of turn. This is enough to give the impression of turning.
+Rotation is shown by sliding the image onto the screen from the opposite side to the direction of turn. This is enough to give the impression of turning.
 
 The project report needs to describe the overall requirements for the project, how the project was developed and post development testing. All marks are allocated based on the contents of the project report.
