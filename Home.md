@@ -4,7 +4,7 @@ The Labyrinth game has been developed as an example [OCR A-Level Computer Scienc
 
 My [Connect4]( https://github.com/MartinButlerAAA/Connect4) game is another example A-Level project, which includes an example report. The project is worth 20% of the overall course mark; all project marks are awarded for the report. The examiner will not look at or run the software. However, it is recommended that the report includes a link to a YouTube Video software demonstration.
 
-The project is only viable if the mazes are created by the software, rather than using fixed mazes developed by the author. I investigated different approaches to generate mazes.
+Labyrinth is only viable as an A-Level project if the software creates the mazes; I therefore investigated different approaches.
 
 Approach 1: Start with a solid array (as shown on the left), then cut random corridors through it. Make sure each new corridor intersects at least one existing corridor. 
 
