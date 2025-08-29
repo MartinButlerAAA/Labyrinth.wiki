@@ -1,6 +1,6 @@
 # Labyrinth
 
-The Labyrinth game has been developed as an example of an [OCR A-Level Computer Science]( /www.ocr.org.uk/qualifications/as-and-a-level/computer-science-h046-h446-from-2015/) project. Games are a popular choice for projects; however, the emphasis must be on algorithms, rather than graphics (although the project is expected to have a graphical user interface). 
+The Labyrinth game has been developed as an example of an [OCR A-Level Computer Science](https://www.ocr.org.uk/qualifications/as-and-a-level/computer-science-h046-h446-from-2015/) project. Games are a popular choice for projects; however, the emphasis must be on algorithms, rather than graphics (although the project is expected to have a graphical user interface). 
 
 My [Connect4]( https://github.com/MartinButlerAAA/Connect4) game is another example A-Level project, which includes an example project report. The project is worth 20% of the overall course mark; all project marks are awarded for the report. The examiner will not look at the code or run the software. However, it is recommended to include a YouTube Video link in the report, to demonstrate the software.
 
